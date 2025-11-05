@@ -14,3 +14,6 @@ Route::get('/test', function () {
         return "Lỗi kết nối CSDL: " . $e->getMessage();
     }
 });
+Auth::routes();
+
+Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
